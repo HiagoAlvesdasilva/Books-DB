@@ -1,0 +1,42 @@
+[
+    {
+        "id": "4",
+        "nome": "Entendendo algoritmos",
+        "src": "livro2.png" 
+    },
+    {
+        "id": "5",
+        "nome": "Cangaceiro Javascript",
+        "src": "livro2.png"
+    },
+    {
+        "id": "7",
+        "nome": "Guia básico de C#",
+        "src": "livro2.png"
+    },
+    {
+        "id": "8",
+        "nome": "Guia básico de JavaScript",
+        "src": "livro2.png"
+    },
+    {
+        "id": "9",
+        "nome": "Código Limpo",
+        "src": "livro2.png"
+    },
+    {
+        "id": "10",
+        "nome": "JavaScript para iniciantes",
+        "src": "livro2.png"
+    },
+    {
+        "id": "11",
+        "nome": "Conhecendo o python",
+        "src": "livro2.png"
+    },
+    {
+        "id": "12",
+        "nome": "Imersão Alura",
+        "src": "livro2.png"
+    }
+]
